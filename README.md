@@ -47,6 +47,29 @@ Copy `skills/ai-ad-creative-studio/` into `~/.gemini/config/skills/`, `~/.claude
 
 ---
 
+## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+
+1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-ad-creative-studio/SKILL.md` and bilingual templates in `skills/ai-ad-creative-studio/references/templates.md`.
+2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
+
+### Sample Prompts / Câu lệnh mẫu
+- *"English:"*
+- *"Launching a new paid social campaign and needing a structured 3x3x2 creative testing matrix"*
+- *"Writing production briefs for static image ads, carousel ads, or UGC-style short videos"*
+
+## Multi-Language CLI Runners (`scripts/`)
+
+| Language | File | Sample Commands |
+| :--- | :--- | :--- |
+| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
+| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
+| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
+| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
+| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
+
+---
+
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
