@@ -1,0 +1,18 @@
+{
+  "name": "ai-ad-creative-studio",
+  "displayName": "AI Ad Creative Studio - Design multi-angle ad creative briefs, visual prompts, and A/B copy matrices | Xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-ad-creative-studio",
+  "homepage": "https://github.com/vbc-official/ai-ad-creative-studio",
+  "description": "Design multi-angle ad creative briefs, visual prompts, and A/B copy matrices. Xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B. Target: Performance Marketers, Sellers / Nhà quảng cáo, Chủ shop.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "English:",
+    "Launching a new paid social campaign and needing a structured 3x3x2 creative testing matrix",
+    "Writing production briefs for static image ads, carousel ads, or UGC-style short videos"
+  ]
+}
