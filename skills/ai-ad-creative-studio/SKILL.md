@@ -1,12 +1,7 @@
 ---
 name: ai-ad-creative-studio
-description: Design multi-angle ad creative briefs, visual prompts, and A/B copy matrices. Xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B.
-metadata:
-  title: "AI Ad Creative Studio"
-  group: "Global Bilingual"
-  target_users: "Performance Marketers, Sellers / Nhà quảng cáo, Chủ shop"
-  menu_categories: ["Marketing", "Design", "E-commerce"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Ad Creative Studio: Design multi-angle ad creative briefs, visual prompts, and A/B copy matrices. Xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B.
 ---
 
 # AI Ad Creative Studio
