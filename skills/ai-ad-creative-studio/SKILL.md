@@ -1,7 +1,7 @@
 ---
 name: ai-ad-creative-studio
 description: >-
-  Use when applying AI Ad Creative Studio: Design multi-angle ad creative briefs, visual prompts, and A/B copy matrices. Xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B.
+  Use when you need to design multi-angle ad creative briefs, visual prompts, and A/B copy matrices | Kích hoạt khi cần xây dựng kịch bản hình ảnh quảng cáo đa góc tiếp cận và ma trận thử nghiệm A/B.
 ---
 
 # AI Ad Creative Studio
